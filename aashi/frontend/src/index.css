@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-zinc-950 text-zinc-50 antialiased;
+  }
+}
+
+.markdown-body pre {
+  @apply bg-zinc-900 rounded-md p-4 overflow-x-auto border border-zinc-800 my-4;
+}
+.markdown-body code {
+  @apply font-mono text-sm;
+}
+.markdown-body p {
+  @apply mb-4 leading-relaxed;
+}
+.markdown-body p:last-child {
+  @apply mb-0;
+}
+.markdown-body ul {
+  @apply list-disc list-inside mb-4;
+}
+.markdown-body ol {
+  @apply list-decimal list-inside mb-4;
+}
+.markdown-body h1 {
+  @apply text-2xl font-bold mb-4 mt-6;
+}
+.markdown-body h2 {
+  @apply text-xl font-bold mb-3 mt-5;
+}
+.markdown-body h3 {
+  @apply text-lg font-bold mb-2 mt-4;
+}
+.markdown-body a {
+  @apply text-blue-400 hover:underline;
+}
+.markdown-body blockquote {
+  @apply border-l-4 border-zinc-700 pl-4 italic text-zinc-400 my-4 bg-zinc-900 py-2;
+}
